@@ -42,9 +42,9 @@ Variables, methods and constructors which are declared protected in a superclass
                1=Java Access Modifiers.
                2=Non Access Modifiers.
 ### 1=Access Control Modifiers:
-               *=Visible to the class only (private).
-               *=Visible to the world (public).
-               *=Visible to the package and all subclasses (protected).
+               *=Private.
+               *=Public.
+               *=Protected.
 ### 2=Non Access Modifiers:
      *=The static modifier for creating class methods and variables.
      *=The final modifier for finalizing the implementations of classes, methods, and variables.
