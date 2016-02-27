@@ -2,10 +2,10 @@
 #.................>>> ROLL NO....35
 #..................>>> OOP ASSIGNMENT
 ##Q=1=== what is class in java?
-### Ans=A class is nothing but a blueprint or a template for creating different objects which defines its properties and behaviors. Java class objects exhibit the properties and behaviors defined by its class. A class can contain fields and methods to describe the behavior of an object.
+ Ans=A class is nothing but a blueprint or a template for creating different objects which defines its properties and behaviors. Java class objects exhibit the properties and behaviors defined by its class. A class can contain fields and methods to describe the behavior of an object.
 
 ##Q=2===Difference between local  variable and class variable?
-### Ans=Local variables: 
+###  Ans=Local variables: 
 ### Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
 ## Class variables:
 ###  Class variables are variables declared with in a class, outside any method, with the static keyword.
