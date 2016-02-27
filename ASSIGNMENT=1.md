@@ -39,8 +39,8 @@ Variables, methods and constructors which are declared protected in a superclass
 ## Q=6=Types of modifiers in java?
 ###Ans:
  Modifiers are keywords that you add to those definitions to change their meanings. The Java language has a wide variety of modifiers, including the following:
-               1=Java Access Modifiers.
-               2=Non Access Modifiers.
+             ========  1=Java Access Modifiers.
+             ========  2=Non Access Modifiers.
 ### 1=Access Control Modifiers:
                *=Private.
                *=Public.
