@@ -22,10 +22,10 @@ Getter and setter methods are used to retrieve and manipulate private variables 
 ## Q=5=What is access modifiers in java?
 ### Ans:
 Java provides a number of access modifiers to set access levels for classes, variables, methods and constructors. The four access levels are:
-###  =1=Visible to the package. the default. No modifiers are needed.
-###  =2=Visible to the class only (private).
-###  =3=Visible to the world (public).
-###  =4=Visible to the package and all subclasses (protected).
+ =1=Visible to the package. the default. No modifiers are needed.
+ =2=Visible to the class only (private).
+ =3=Visible to the world (public).
+ =4=Visible to the package and all subclasses (protected).
 
 ###  1=Default Access Modifier - No keyword:
  Default access modifier means we do not explicitly declare an access modifier for a class, field, method, etc.A variable or method declared without any access control modifier is available to any other class in the same package. The fields in an interface are implicitly public static final and the methods in an interface are by default public.
@@ -39,15 +39,15 @@ Variables, methods and constructors which are declared protected in a superclass
 ## Q=6=Types of modifiers in java?
 ###Ans:
  Modifiers are keywords that you add to those definitions to change their meanings. The Java language has a wide variety of modifiers, including the following:
-###  1=Java Access Modifiers.
-###  2=Non Access Modifiers.
-###  1=Access Control Modifiers:
-### *=Visible to the class only (private).
-### *=Visible to the world (public).
-### *=Visible to the package and all subclasses (protected).
-## 2=Non Access Modifiers:
-### *=The static modifier for creating class methods and variables
-### *=The final modifier for finalizing the implementations of classes, methods, and variables.
+               1=Java Access Modifiers.
+               2=Non Access Modifiers.
+ ### 1=Access Control Modifiers:
+               *=Visible to the class only (private).
+               *=Visible to the world (public).
+               *=Visible to the package and all subclasses (protected).
+### 2=Non Access Modifiers:
+       *=The static modifier for creating class methods and variables
+       *=The final modifier for finalizing the implementations of classes, methods, and variables.
 
 
 
