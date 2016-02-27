@@ -46,8 +46,8 @@ Variables, methods and constructors which are declared protected in a superclass
                *=Visible to the world (public).
                *=Visible to the package and all subclasses (protected).
 ### 2=Non Access Modifiers:
-  *=The static modifier for creating class methods and variables.
-  *=The final modifier for finalizing the implementations of classes, methods, and variables.
+     *=The static modifier for creating class methods and variables.
+     *=The final modifier for finalizing the implementations of classes, methods, and variables.
 
 
 
