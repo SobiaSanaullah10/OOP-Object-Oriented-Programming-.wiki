@@ -12,7 +12,7 @@
 
 ## Q=3=What is Constructor in java?
 ### Ans==Constructor in java is a special type of method that is used to initialize the object.Java constructor is invoked at the time of object creation. It constructs the values i.e. provides data for the object that is why it is known as constructor.. Every class has a constructor. 
-## If we do not explicitly write a constructor for a class the Java compiler builds a default constructor for that class.Each time a new object is created, at least one constructor will be invoked. The main rule of constructors is that they should have the same name as the class. A class can have more than one constructor.
+### If we do not explicitly write a constructor for a class the Java compiler builds a default constructor for that class.Each time a new object is created, at least one constructor will be invoked. The main rule of constructors is that they should have the same name as the class. A class can have more than one constructor.
 
 ## Q=4=What is getter and setter in java?
 ### Ans==Getter and setter methods are used to retrieve and manipulate private variables in a different class. A "getter" method does as it name suggest, retrieves a the attribute of the same name. A setter method allows you to set the value of the attribute.
