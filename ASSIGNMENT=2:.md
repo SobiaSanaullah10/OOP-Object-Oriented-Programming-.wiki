@@ -17,8 +17,7 @@
 ### if(this.top==20-1){
 ### return true;
 ### }
-### else
-### {
+### else {
 return false;
 ###} 
 ### }
@@ -29,9 +28,9 @@ public boolean isEmpty(){
 }
 else
 {
-return false;
-}
-}
-public void main (int number)
+``return false;
+``}
+``}
+``public void main (int number)
 {
 if(isFull()==
