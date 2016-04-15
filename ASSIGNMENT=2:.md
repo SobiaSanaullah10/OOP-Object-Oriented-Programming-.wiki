@@ -5,14 +5,18 @@
 
 
 
- public class stack{
- public int[] stk=new int[20];
- public int top;
- public stack(){
- this.top=-1;
-### 
-### 
-### 
+
+
+###  public class stack{
+###  public int[] stk=new int[20];
+###  public int top;
+###  public stack(){
+###  this.top=-1;
+### }
+### public boolean isFull(){
+### if(this.top==20-1){
+return 1;
+}
 ### 
 ### 
 ### 
