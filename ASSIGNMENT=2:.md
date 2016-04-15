@@ -4,3 +4,20 @@
 
 
 
+
+### public class stack{
+### public int[] stk=new int[20];
+### public int top;
+### public stack(){
+###  this.top=-1;
+### 
+### 
+### 
+### 
+### 
+### 
+### 
+### 
+
+### 
+### 
