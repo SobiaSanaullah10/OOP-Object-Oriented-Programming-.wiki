@@ -55,7 +55,7 @@
 ###        System.out.print("pop element=");
 ###         number=this.stk[this.top];
 ###         this.top=this.top-1;
-###         System.out.print(number + " ");
+###         System.out.print(number + "   ");
 ### 
 ###     }
 ###     return number;
