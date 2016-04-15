@@ -5,7 +5,7 @@
 
 
 
-
+## pakage stack;
 
 ###  public class stack{
 ###  public int[] stk=new int[20];
