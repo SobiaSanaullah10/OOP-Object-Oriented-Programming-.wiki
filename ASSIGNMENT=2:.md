@@ -15,13 +15,23 @@
 ### }
 ### public boolean isFull(){
 ### if(this.top==20-1){
-return 1;
+### return true;
+### }
+### else
+### {
+return false;
+###} 
+### }
+public boolean isEmpty(){
+### if(this.top==-1)
+{
+### return true; 
 }
-### 
-### 
-### 
-### 
-### 
-
-### 
-### 
+else
+{
+return false;
+}
+}
+public void main (int number)
+{
+if(isFull()==
