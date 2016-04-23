@@ -40,7 +40,7 @@ public interface A {
 
 public int salary(int s);
 
-public int Employee(int e)'
+public int Employee(int e);
 
 public void home();
 
@@ -69,4 +69,12 @@ public int Employee (int e){
 
  }
 
+public static void main(String[] args){
+
+    B obj=new B();
+
+    obj.salary(200000);
+
+    obj.Employee(5);
+}
 }
