@@ -22,10 +22,51 @@ public B(int i){
 super(int i);
 
 system.out.print\n("This is a B class " );
+
 }
 
 }
+
 public static void main(String args[]) {
 
+public B obj=new B(5);
+
+}
+
+}
 ## Interface class:
 
+public interface A {
+
+public int salary(int s);
+
+public int Employee(int e)'
+
+public void home();
+
+}
+
+public class B implements A{
+
+@Override
+
+public int salary(int s){
+
+    return n;
+}
+@Override
+
+public int Employee (int e){
+
+    return n;
+}
+
+@Override
+
+ public void home(){
+
+    System.out.println("This is a home");
+
+ }
+
+}
