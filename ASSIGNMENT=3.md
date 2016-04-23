@@ -1,4 +1,4 @@
-## 
+# QUESTION 1:Code.
 ##Abstract Class: 
 
 package abstract;
@@ -80,7 +80,7 @@ public static void main(String[] args){
 
 }
 
-
+# QUESTION =2:
 ## What are exist  variable in Interface?
 
 ANS:Variable exist in interface variables decleare in static and final by default:
@@ -92,6 +92,7 @@ Public for the accessibility across all the classes, just like the methods prese
 
 ### Final:
 Final  to make them constants. If 2 classes implement the same interface and you give both of them the right to change the value, conflict will occur in the current value of the var, which is why only one time initialization is permitted.
+# QUESTION =3:
 ## Difference between Abstract class and Interface.?
 ## ANS:
 ### Abstract Class:
