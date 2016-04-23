@@ -77,4 +77,18 @@ public static void main(String[] args){
 
     obj.Employee(5);
 }
+
 }
+
+
+## What are exixt  variable in Interface?
+
+ANS:Variable exist in interface variables decleare in static and final by default:
+### public: 
+Public for the accessibility across all the classes, just like the methods present in the interface
+
+### static: 
+as interface cannot have an object, the interfaceName.variableName can be used to reference it or directly the variableName in the class implementing it.
+
+### final:
+Final  to make them constants. If 2 classes implement the same interface and you give both of them the right to change the value, conflict will occur in the current value of the var, which is why only one time initialization is permitted.
