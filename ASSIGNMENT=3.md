@@ -19,7 +19,7 @@ public class B extend A{
 
 public B(int i){
 
-super(int i);
+super(i);
 
 system.out.print\n("This is a B class " );
 
