@@ -52,13 +52,13 @@ public class B implements A{
 
 public int salary(int s){
 
-    return n;
+    return s;
 }
 @Override
 
 public int Employee (int e){
 
-    return n;
+    return e;
 }
 
 @Override
