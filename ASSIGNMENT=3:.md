@@ -39,7 +39,7 @@ public B obj=new B(5);
 }
 
 }
-## Interface class:
+## Interface :
 
 public interface A {
 
