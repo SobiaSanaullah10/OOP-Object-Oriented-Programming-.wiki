@@ -81,7 +81,7 @@ public static void main(String[] args){
 }
 
 
-## What are exixt  variable in Interface?
+## What are exist  variable in Interface?
 
 ANS:Variable exist in interface variables decleare in static and final by default:
 ### Public: 
@@ -93,7 +93,7 @@ Public for the accessibility across all the classes, just like the methods prese
 ### Final:
 Final  to make them constants. If 2 classes implement the same interface and you give both of them the right to change the value, conflict will occur in the current value of the var, which is why only one time initialization is permitted.
 ## Difference between Abstract class and Interface.?
-ANS:
+## ANS:
 ### Abstract Class:
 1:Abstract class can have abstract and non-abstractmethods.
 
@@ -108,8 +108,11 @@ ANS:
 6:The abstract keyword is used to declare abstract class.
 
 Example:
+
 public abstract class Shape{
+
 public abstract void draw();
+
 }
 ### Interface:
 1:Interface can have only abstract methods.
@@ -125,7 +128,10 @@ public abstract void draw();
 6:The interface keyword is used to declare interface.
 
 Example:
+
 public interface Drawable{
+
 void draw();
+
 }
 
