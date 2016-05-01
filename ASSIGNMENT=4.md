@@ -84,21 +84,21 @@ else
          queue obj=new queue();
 
 
+            obj.enque(15);
+
+            obj.enque(25);
+
+            obj.enque(23);
+
+            obj.enque(6);
+
             obj.enque(5);
 
             obj.enque(6);
 
-            obj.enque(4);
+            obj.enque(20);
 
-            obj.enque(7);
-
-            obj.enque(9);
-
-            obj.enque(5);
-
-            obj.enque(8);
-
-            obj.enque(0);
+            obj.enque(10);
 
             System.out.println("The stack element before enqueue");
 
