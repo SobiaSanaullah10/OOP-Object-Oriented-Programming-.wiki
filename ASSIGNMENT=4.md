@@ -1,3 +1,6 @@
+#.................. >>>NAME.......SOBIA 
+#.................>>> ROLL NO....35
+#..................>>> OOP ASSIGNMENT=4:
 
 public class queue {
 
